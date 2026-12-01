@@ -1,0 +1,583 @@
+{
+  "id": "concept",
+  "label": "Pose sensual",
+  "revision": "14.7d-hand-contact-gaze-refinement",
+  "space": "glTF raw local post-rest rotation; quaternions [x,y,z,w]",
+  "hipsPositionOffset": [
+    0.032,
+    -0.009734,
+    0.004
+  ],
+  "humanoid": {
+    "hips": [
+      0.035373,
+      -0.137358,
+      0.051377,
+      0.988555
+    ],
+    "spine": [
+      -0.029681,
+      0.078046,
+      -0.046008,
+      0.995445
+    ],
+    "chest": [
+      -0.021397,
+      0.064938,
+      -0.020616,
+      0.997447
+    ],
+    "upperChest": [
+      -0.012578,
+      0.020724,
+      -0.02468,
+      0.999401
+    ],
+    "neck": [
+      -0.047857,
+      0.179007,
+      0.014318,
+      0.982579
+    ],
+    "head": [
+      -0.049222,
+      0.360122,
+      0.03457,
+      0.930964
+    ],
+    "leftEye": [
+      0.019179,
+      -0.043611,
+      0.000837,
+      0.998864
+    ],
+    "rightEye": [
+      0.019179,
+      -0.043611,
+      0.000837,
+      0.998864
+    ],
+    "leftUpperLeg": [
+      -0.092993,
+      0.000631,
+      -0.025517,
+      0.99534
+    ],
+    "leftLowerLeg": [
+      0.088229,
+      -0.001304,
+      -0.026423,
+      0.995749
+    ],
+    "leftFoot": [
+      -0.041953,
+      0.210798,
+      0.023082,
+      0.976356
+    ],
+    "rightUpperLeg": [
+      -0.181513,
+      0.00118,
+      -0.043732,
+      0.982415
+    ],
+    "rightLowerLeg": [
+      0.101537,
+      -0.000491,
+      -0.009139,
+      0.99479
+    ],
+    "rightFoot": [
+      0.037925,
+      0.015143,
+      0.025762,
+      0.998834
+    ],
+    "leftShoulder": [
+      0.001465,
+      -0.047956,
+      -0.091396,
+      0.994658
+    ],
+    "leftUpperArm": [
+      0.127739,
+      0.208053,
+      -0.119393,
+      0.962363
+    ],
+    "leftLowerArm": [
+      0.132263,
+      -0.779173,
+      -0.429401,
+      0.437047
+    ],
+    "leftHand": [
+      -0.09559,
+      0.075676,
+      0.208119,
+      0.970475
+    ],
+    "rightShoulder": [
+      -0.001066,
+      0.01742,
+      -0.165023,
+      0.986135
+    ],
+    "rightUpperArm": [
+      0.210221,
+      -0.01736,
+      0.065539,
+      0.9753
+    ],
+    "rightLowerArm": [
+      0.386345,
+      -0.77884,
+      -0.410123,
+      0.275582
+    ],
+    "rightHand": [
+      0.47957,
+      0.535525,
+      0.241703,
+      0.651771
+    ],
+    "leftThumbMetacarpal": [
+      0.033324,
+      0.036366,
+      -0.042349,
+      0.997885
+    ],
+    "leftThumbProximal": [
+      0,
+      0,
+      -0.034899,
+      0.999391
+    ],
+    "leftThumbDistal": [
+      0,
+      0,
+      -0.026177,
+      0.999657
+    ],
+    "leftIndexProximal": [
+      -0.001142,
+      0.021785,
+      -0.052324,
+      0.998392
+    ],
+    "leftIndexIntermediate": [
+      0,
+      0,
+      -0.061049,
+      0.998135
+    ],
+    "leftIndexDistal": [
+      0,
+      0,
+      -0.034899,
+      0.999391
+    ],
+    "leftMiddleProximal": [
+      -0.000243,
+      0.003482,
+      -0.069756,
+      0.997558
+    ],
+    "leftMiddleIntermediate": [
+      0,
+      0,
+      -0.078459,
+      0.996917
+    ],
+    "leftMiddleDistal": [
+      0,
+      0,
+      -0.043619,
+      0.999048
+    ],
+    "leftRingProximal": [
+      0.000913,
+      -0.010432,
+      -0.087151,
+      0.99614
+    ],
+    "leftRingIntermediate": [
+      0,
+      0,
+      -0.095846,
+      0.995396
+    ],
+    "leftRingDistal": [
+      0,
+      0,
+      -0.052336,
+      0.99863
+    ],
+    "leftLittleProximal": [
+      0.002554,
+      -0.024298,
+      -0.104497,
+      0.994225
+    ],
+    "leftLittleIntermediate": [
+      0,
+      0,
+      -0.113203,
+      0.993572
+    ],
+    "leftLittleDistal": [
+      0,
+      0,
+      -0.061049,
+      0.998135
+    ],
+    "rightThumbMetacarpal": [
+      0.074213,
+      0.182866,
+      0.129378,
+      0.971758
+    ],
+    "rightThumbProximal": [
+      0,
+      0,
+      0.121869,
+      0.992546
+    ],
+    "rightThumbDistal": [
+      0,
+      0,
+      0.087156,
+      0.996195
+    ],
+    "rightIndexProximal": [
+      -0.003869,
+      -0.025889,
+      0.147759,
+      0.988677
+    ],
+    "rightIndexIntermediate": [
+      0,
+      0,
+      0.182236,
+      0.983255
+    ],
+    "rightIndexDistal": [
+      0,
+      0,
+      0.095846,
+      0.995396
+    ],
+    "rightMiddleProximal": [
+      -0.000795,
+      -0.00429,
+      0.182234,
+      0.983246
+    ],
+    "rightMiddleIntermediate": [
+      0,
+      0,
+      0.21644,
+      0.976296
+    ],
+    "rightMiddleDistal": [
+      0,
+      0,
+      0.113203,
+      0.993572
+    ],
+    "rightRingProximal": [
+      0.002721,
+      0.012804,
+      0.207894,
+      0.978064
+    ],
+    "rightRingIntermediate": [
+      0,
+      0,
+      0.241922,
+      0.970296
+    ],
+    "rightRingDistal": [
+      0,
+      0,
+      0.121869,
+      0.992546
+    ],
+    "rightLittleProximal": [
+      0.007129,
+      0.029695,
+      0.233336,
+      0.971916
+    ],
+    "rightLittleIntermediate": [
+      0,
+      0,
+      0.258819,
+      0.965926
+    ],
+    "rightLittleDistal": [
+      0,
+      0,
+      0.130526,
+      0.991445
+    ]
+  },
+  "secondary": {
+    "KITSUNE_Tail_01": [
+      0.038967,
+      0.121775,
+      0.004785,
+      0.991781
+    ],
+    "KITSUNE_Tail_02": [
+      0.021603,
+      0.13914,
+      0.003036,
+      0.990032
+    ],
+    "KITSUNE_Tail_03": [
+      0,
+      0.078459,
+      0,
+      0.996917
+    ],
+    "KITSUNE_Tail_04": [
+      0,
+      0.043619,
+      0,
+      0.999048
+    ]
+  },
+  "expressions": {
+    "sensualSmile": 1,
+    "sleeveEaseRight": 0.22,
+    "sleeveEaseLeft": 0.45
+  },
+  "gaze_offset_degrees": [
+    -5,
+    -2.2
+  ],
+  "metrics": {
+    "chestYawDeg": 0.86,
+    "neckYawDeg": 22.13,
+    "headWorldYawDeg": 65.49,
+    "headRelChestYawDeg": 64.62,
+    "headPitchUpDeg": 7.79,
+    "neckPitchUpDeg": -0.66,
+    "shoulderAsymmetryMm": 58.8,
+    "rightShoulderY": 1.3865,
+    "rightElbowPos": [
+      -0.21,
+      1.523,
+      0.03
+    ],
+    "rightWristPos": [
+      -0.094,
+      1.603,
+      -0.117
+    ],
+    "rightForearmHorizDeg": 23.2,
+    "rightHandEarMinMm": 18.9,
+    "rightHandInEarBox": 0,
+    "rightHandHairMinMm": 0.4,
+    "rHandSkullDistMm": 131.9,
+    "rWristDorsalVec": [
+      -0.195,
+      0.206,
+      0.959
+    ],
+    "rForeDorsalVec": [
+      0.353,
+      0.675,
+      0.648
+    ],
+    "leftShoulderY": 1.3278,
+    "leftElbowPos": [
+      0.327,
+      1.242,
+      -0.016
+    ],
+    "leftWristPos": [
+      0.153,
+      1.14,
+      0.017
+    ],
+    "leftForearmHorizDeg": -30,
+    "leftHandAboveHipsMm": 133,
+    "leftHandHipsLocal": [
+      0.093,
+      0.13,
+      -0.005
+    ],
+    "waistMaxXAtHandY": 0.075,
+    "leftHandWaistClearanceMm": 17.5,
+    "leftHandTailMinMm": 465.3,
+    "leftKneeFlexDeg": 12.3,
+    "rightKneeFlexDeg": 13.49,
+    "footGroundDeltaMm": 0
+  },
+  "sourceBlend": "experiments/phase14_6_sensual_pose_refinement/kitsune_sensual_pose.blend",
+  "sourceAction": "POSE · concept_variant_C_final",
+  "derivedFrom": "assets/poses/refinements/phase14_7c/concept.json",
+  "derivedFromSha256": "e6805f906112c1ca042d4788f1841646d3aca536d284113a1ed0286ba82a5aa9",
+  "selectedVariant": "B",
+  "selectedRightCandidate": "RB",
+  "rightHandMetricsByHair": {
+    "O1": {
+      "palmMinMm": 3.1,
+      "palmP25Mm": 13,
+      "palmMedianMm": 20.9,
+      "fingersMinMm": 1.2,
+      "fingersP25Mm": 4.7,
+      "fingersMedianMm": 7,
+      "tipDistsMm": {
+        "Thumb": 7.4,
+        "Index": 6.1,
+        "Middle": 4,
+        "Ring": 6.2,
+        "Little": 7.7
+      },
+      "palmFacingHairDot": 0.824,
+      "earMinMm": 23,
+      "inEarBox": 0,
+      "skullMinMm": 1.1,
+      "deepHairPenCount": 0,
+      "rForeHorizDeg": 36.4,
+      "rElbowY": 1.456,
+      "rWristDorsalZ": 0.921,
+      "rWristPos": [
+        -0.094,
+        1.578,
+        0.018
+      ]
+    },
+    "O2": {
+      "palmMinMm": 0.4,
+      "palmP25Mm": 7.2,
+      "palmMedianMm": 11.6,
+      "fingersMinMm": 0.3,
+      "fingersP25Mm": 5.8,
+      "fingersMedianMm": 11.5,
+      "tipDistsMm": {
+        "Thumb": 4.5,
+        "Index": 2.1,
+        "Middle": 12.8,
+        "Ring": 18.7,
+        "Little": 19.1
+      },
+      "palmFacingHairDot": 0.824,
+      "earMinMm": 23,
+      "inEarBox": 0,
+      "skullMinMm": 1.1,
+      "deepHairPenCount": 0,
+      "rForeHorizDeg": 36.4,
+      "rElbowY": 1.456,
+      "rWristDorsalZ": 0.921,
+      "rWristPos": [
+        -0.094,
+        1.578,
+        0.018
+      ]
+    },
+    "O3": {
+      "palmMinMm": 3.3,
+      "palmP25Mm": 14.1,
+      "palmMedianMm": 21.4,
+      "fingersMinMm": 0.6,
+      "fingersP25Mm": 4.8,
+      "fingersMedianMm": 7,
+      "tipDistsMm": {
+        "Thumb": 5.3,
+        "Index": 5,
+        "Middle": 4.3,
+        "Ring": 9.1,
+        "Little": 20.7
+      },
+      "palmFacingHairDot": 0.824,
+      "earMinMm": 23,
+      "inEarBox": 0,
+      "skullMinMm": 1.1,
+      "deepHairPenCount": 0,
+      "rForeHorizDeg": 36.4,
+      "rElbowY": 1.456,
+      "rWristDorsalZ": 0.921,
+      "rWristPos": [
+        -0.094,
+        1.578,
+        0.018
+      ]
+    },
+    "H1": {
+      "palmMinMm": 1,
+      "palmP25Mm": 6.2,
+      "palmMedianMm": 10.4,
+      "fingersMinMm": 1.4,
+      "fingersP25Mm": 5.5,
+      "fingersMedianMm": 8.4,
+      "tipDistsMm": {
+        "Thumb": 7.3,
+        "Index": 5,
+        "Middle": 9.5,
+        "Ring": 15.9,
+        "Little": 17.3
+      },
+      "palmFacingHairDot": 0.824,
+      "earMinMm": 23,
+      "inEarBox": 0,
+      "skullMinMm": 1.1,
+      "deepHairPenCount": 0,
+      "rForeHorizDeg": 36.4,
+      "rElbowY": 1.456,
+      "rWristDorsalZ": 0.921,
+      "rWristPos": [
+        -0.094,
+        1.578,
+        0.018
+      ]
+    },
+    "H2": {
+      "palmMinMm": 3.1,
+      "palmP25Mm": 13,
+      "palmMedianMm": 20.9,
+      "fingersMinMm": 1.2,
+      "fingersP25Mm": 4.7,
+      "fingersMedianMm": 7,
+      "tipDistsMm": {
+        "Thumb": 7.4,
+        "Index": 6.1,
+        "Middle": 4,
+        "Ring": 6.2,
+        "Little": 7.7
+      },
+      "palmFacingHairDot": 0.824,
+      "earMinMm": 23,
+      "inEarBox": 0,
+      "skullMinMm": 1.1,
+      "deepHairPenCount": 0,
+      "rForeHorizDeg": 36.4,
+      "rElbowY": 1.456,
+      "rWristDorsalZ": 0.921,
+      "rWristPos": [
+        -0.094,
+        1.578,
+        0.018
+      ]
+    }
+  },
+  "leftHandNakedMetrics": {
+    "penVerts": 0,
+    "totalHandVerts": 750,
+    "minSignedMm": 13.9,
+    "p10Mm": 30.4,
+    "palmMinMm": 35,
+    "palmMedianMm": 59.6,
+    "fingersMinMm": 13.9,
+    "fingersMedianMm": 45.7,
+    "palmToWaistDot": 0.99,
+    "leftHandAboveHipsMm": 141.7,
+    "lForeHorizDeg": -23.2,
+    "tailMinMm": 206
+  },
+  "elbowCorrectionDegrees": 82,
+  "elbowCorrectionSource": "Fase 14.8B: rotación humeral compensada sobre el eje de bind; preserva el objetivo y la orientación de ambas manos."
+}

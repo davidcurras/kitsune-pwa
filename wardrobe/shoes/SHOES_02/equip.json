@@ -1,0 +1,80 @@
+{
+  "id": "SHOES_02",
+  "name": "Geta/sandalia floral",
+  "origin": "V1",
+  "geometry": "shoes/SHOES_02/mesh.glb",
+  "configuration": "shoes/SHOES_02/equip.json",
+  "rig": {
+    "contract": "kitsune-raw-v1",
+    "jointNames": [
+      "J_Bip_L_LowerLeg",
+      "J_Bip_L_Foot",
+      "J_Bip_L_ToeBase",
+      "J_Bip_R_LowerLeg",
+      "J_Bip_R_Foot",
+      "J_Bip_R_ToeBase"
+    ],
+    "bindSpace": "canonical glTF metres Y-up; inverseBindMatrices from approved raw rig; mesh bindMatrix identity"
+  },
+  "bodyMask": [],
+  "correctives": {
+    "mode": "none"
+  },
+  "offsets": {
+    "rootY": -0.014663403659492763,
+    "footPitchDegrees": 0,
+    "toePitchDegrees": 0,
+    "geometryYMin": 0.014663403659492763,
+    "geometryYMax": 0.10283516533258676
+  },
+  "metrics": {
+    "triangles": 296,
+    "vertices": 302,
+    "materials": 2,
+    "drawPrimitives": 2,
+    "bytes": 30100,
+    "textures": [
+      "0b5f70e69485520a6eb3c6abe95ec49d2c2b65c49e6d72d38107ea7a743db217.png",
+      "34fa6b501fe9f48ca052001473ac1ee03742fe5082e9b5ca32c19579df0e2d87.png",
+      "746390fb54c4b86115ec29e0855ebc7e79b4b6482c299de9431092bbe4495a8f.png",
+      "f50d52f12a2f88eb7a859f7205264c0d8cd67a3650623ae894c73af4243aa4f1.png"
+    ]
+  },
+  "production": {
+    "retargeted": true,
+    "separatedIntegratedBootComponents": 0,
+    "rigidShoulderPlates": 0,
+    "clearanceVerticesAdjusted": 30,
+    "maximumInitialFitChangeM": 0.001608576879333723,
+    "tailTrianglesCut": 0,
+    "bodyOverlayTriangles": 0
+  },
+  "validation": {
+    "status": "validated-desktop",
+    "artisticApproval": "pending-user-review",
+    "physicalQuest3": "not-tested",
+    "gltfErrors": 0,
+    "gltfWarnings": 6,
+    "integrityReport": "integrity.json",
+    "runtimeReport": "runtime_qa.json",
+    "renderPrefix": "shoes/SHOES_02",
+    "geometrySha256": "a004445433a2522bf1368401276cf5f364bff481af58f0c43b5debda9516e709"
+  },
+  "limitations": [
+    "No cloth simulation; shared humanoid animation only.",
+    "Body masking is reversible and recomputed from original index buffers."
+  ],
+  "measurements": {
+    "soleHeightEstimateM": 0.018352531182322954,
+    "heelElevationEstimateM": 0.015929027299793744,
+    "heelSurfaceYEstimateM": 0.04894496214160946,
+    "forefootSurfaceYEstimateM": 0.03301593484181572,
+    "method": "Lower 20th percentile of upward surface vertices below 0.10m, rear z<-.025m/front z>.070m; visual estimates, not manufacturing measurements.",
+    "floorValidation": "Neutral rest placement only; no foot IK or guaranteed contact throughout actions."
+  },
+  "bodyMaskPolicy": "painted shoe patches only; open foot preserved",
+  "source": {
+    "file": "kitsune_vroid_v1.vrm",
+    "sha256": "2f89e4ab897e7d9d421145123a264e1656dc20dca96f420add529a8996a1fcd8"
+  }
+}

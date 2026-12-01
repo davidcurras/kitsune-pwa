@@ -1,0 +1,176 @@
+{
+  "approved_source_sha256": "cc60454784724ef7f8c83481fde7d83019ec87246858fa6d6d08fc7cf5bfe44f",
+  "matches_canonical_manifest": true,
+  "triangles": 65288,
+  "active_materials": 25,
+  "active_images": 29,
+  "skin_joint_count": 160,
+  "source_blender_bones_validated": 189,
+  "facial_targets": 57,
+  "expressions": [
+    "happy",
+    "angry",
+    "sad",
+    "relaxed",
+    "surprised",
+    "aa",
+    "ih",
+    "ou",
+    "ee",
+    "oh",
+    "blink",
+    "blinkLeft",
+    "blinkRight",
+    "neutral",
+    "softSmile",
+    "confidentLook",
+    "sleeveEaseRight",
+    "sleeveEaseLeft"
+  ],
+  "spring_groups": [
+    {
+      "name": "Bust",
+      "joints": 3
+    },
+    {
+      "name": "Bust",
+      "joints": 3
+    },
+    {
+      "name": "Skirt",
+      "joints": 4
+    },
+    {
+      "name": "Skirt",
+      "joints": 4
+    },
+    {
+      "name": "Skirt",
+      "joints": 4
+    },
+    {
+      "name": "Skirt",
+      "joints": 4
+    },
+    {
+      "name": "Skirt",
+      "joints": 4
+    },
+    {
+      "name": "Skirt",
+      "joints": 4
+    },
+    {
+      "name": "Sleeve",
+      "joints": 3
+    },
+    {
+      "name": "Sleeve",
+      "joints": 3
+    },
+    {
+      "name": "Sleeve",
+      "joints": 3
+    },
+    {
+      "name": "Sleeve",
+      "joints": 3
+    },
+    {
+      "name": "CatEar",
+      "joints": 3
+    },
+    {
+      "name": "CatEar",
+      "joints": 3
+    },
+    {
+      "name": "Hair",
+      "joints": 4
+    },
+    {
+      "name": "Hair",
+      "joints": 4
+    },
+    {
+      "name": "Hair",
+      "joints": 4
+    },
+    {
+      "name": "Hair",
+      "joints": 4
+    },
+    {
+      "name": "Hair",
+      "joints": 4
+    },
+    {
+      "name": "Hair",
+      "joints": 4
+    },
+    {
+      "name": "Hair",
+      "joints": 4
+    },
+    {
+      "name": "Hair",
+      "joints": 6
+    },
+    {
+      "name": "Hair",
+      "joints": 6
+    },
+    {
+      "name": "Hair",
+      "joints": 6
+    },
+    {
+      "name": "Hair",
+      "joints": 6
+    },
+    {
+      "name": "Hair",
+      "joints": 4
+    },
+    {
+      "name": "Hair",
+      "joints": 4
+    },
+    {
+      "name": "Hair",
+      "joints": 3
+    },
+    {
+      "name": "Hair",
+      "joints": 3
+    }
+  ],
+  "feet_y": 6.082756698333469e-08,
+  "crown_y_excluding_ears": 1.704595685005188,
+  "human_height_definition": "Sole minimum to top of scalp hair mesh, excluding fox ears",
+  "human_height_m": 1.704595624177621,
+  "texture_RGBA8_base_MiB": 94.252197265625,
+  "texture_RGBA8_mips_MiB": 125.66959635416667,
+  "file_MiB": 28.060115814208984,
+  "meshes": {
+    "Face (merged)(Clone)": 7080,
+    "Body (merged)": 2582,
+    "Hair A preserved": 31384,
+    "KITSUNE complete V3a body": 10934,
+    "KITSUNE fitted V3e kimono": 3980,
+    "KITSUNE real red sleeve lining": 1350,
+    "KITSUNE dark interior body lining": 2630,
+    "KITSUNE finished fabric thickness": 88,
+    "KITSUNE gold cuffs collar hem": 384,
+    "Obi red woven band": 768,
+    "Obi dark central fold": 192,
+    "Gold cord knot and loops": 2624,
+    "Red hanging tassel -1": 48,
+    "Red hanging tassel 1": 48,
+    "KITSUNE single fox tail": 372,
+    "KITSUNE tailored tail gusset": 288,
+    "KITSUNE opaque pelvic inner closure": 48,
+    "KITSUNE organic tail root": 56,
+    "KITSUNE discreet crossed inner wrap": 432
+  }
+}

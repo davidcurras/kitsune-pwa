@@ -1,0 +1,80 @@
+{
+  "id": "SHOES_06",
+  "name": "Tac\u00f3n bicolor de fiesta",
+  "origin": "V3D",
+  "geometry": "shoes/SHOES_06/mesh.glb",
+  "configuration": "shoes/SHOES_06/equip.json",
+  "rig": {
+    "contract": "kitsune-raw-v1",
+    "jointNames": [
+      "J_Bip_L_LowerLeg",
+      "J_Bip_L_Foot",
+      "J_Bip_L_ToeBase",
+      "J_Bip_R_LowerLeg",
+      "J_Bip_R_Foot",
+      "J_Bip_R_ToeBase"
+    ],
+    "bindSpace": "canonical glTF metres Y-up; inverseBindMatrices from approved raw rig; mesh bindMatrix identity"
+  },
+  "bodyMask": [],
+  "correctives": {
+    "mode": "none"
+  },
+  "offsets": {
+    "rootY": -0.022267212682910504,
+    "footPitchDegrees": 0,
+    "toePitchDegrees": 0,
+    "geometryYMin": 0.022267212682910504,
+    "geometryYMax": 0.16703835359457675
+  },
+  "metrics": {
+    "triangles": 602,
+    "vertices": 518,
+    "materials": 2,
+    "drawPrimitives": 2,
+    "bytes": 45852,
+    "textures": [
+      "0b1d55288855fd28369f679e7a5238dd9e3f06c6ed95c82c3b9ec380e7684abf.png",
+      "4f45f1ae2b05e760f79b34ed6b40430cd3b985f67e3a331e017cac0d1909277e.png",
+      "746390fb54c4b86115ec29e0855ebc7e79b4b6482c299de9431092bbe4495a8f.png",
+      "f50d52f12a2f88eb7a859f7205264c0d8cd67a3650623ae894c73af4243aa4f1.png"
+    ]
+  },
+  "production": {
+    "retargeted": true,
+    "separatedIntegratedBootComponents": 0,
+    "rigidShoulderPlates": 0,
+    "clearanceVerticesAdjusted": 8,
+    "maximumInitialFitChangeM": 0.012,
+    "tailTrianglesCut": 0,
+    "bodyOverlayTriangles": 0
+  },
+  "validation": {
+    "status": "validated-desktop",
+    "artisticApproval": "pending-user-review",
+    "physicalQuest3": "not-tested",
+    "gltfErrors": 0,
+    "gltfWarnings": 6,
+    "integrityReport": "integrity.json",
+    "runtimeReport": "runtime_qa.json",
+    "renderPrefix": "shoes/SHOES_06",
+    "geometrySha256": "2f185ee586b365fd9264d09090227ae1dbbbe49de7de7d53a4d80e38c2268f53"
+  },
+  "limitations": [
+    "No cloth simulation; shared humanoid animation only.",
+    "Body masking is reversible and recomputed from original index buffers."
+  ],
+  "measurements": {
+    "soleHeightEstimateM": 0.013949365022531818,
+    "heelElevationEstimateM": 0.020761874856455254,
+    "heelSurfaceYEstimateM": 0.056978452561897576,
+    "forefootSurfaceYEstimateM": 0.03621657770544232,
+    "method": "Lower 20th percentile of upward surface vertices below 0.10m, rear z<-.025m/front z>.070m; visual estimates, not manufacturing measurements.",
+    "floorValidation": "Neutral rest placement only; no foot IK or guaranteed contact throughout actions."
+  },
+  "bodyMaskPolicy": "painted shoe patches only; open foot preserved",
+  "source": {
+    "file": "kitsune_vroid_v3d.vrm",
+    "sha256": "46453683e1112ee8020a4e2d0817c338d5c07cdb6284c3986ec6b9ddd5e1b9d5"
+  }
+}

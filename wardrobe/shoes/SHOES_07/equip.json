@@ -1,0 +1,79 @@
+{
+  "id": "SHOES_07",
+  "name": "Geta de tira negra",
+  "origin": "V3E",
+  "geometry": "shoes/SHOES_07/mesh.glb",
+  "configuration": "shoes/SHOES_07/equip.json",
+  "rig": {
+    "contract": "kitsune-raw-v1",
+    "jointNames": [
+      "J_Bip_L_LowerLeg",
+      "J_Bip_L_Foot",
+      "J_Bip_L_ToeBase",
+      "J_Bip_R_LowerLeg",
+      "J_Bip_R_Foot",
+      "J_Bip_R_ToeBase"
+    ],
+    "bindSpace": "canonical glTF metres Y-up; inverseBindMatrices from approved raw rig; mesh bindMatrix identity"
+  },
+  "bodyMask": [],
+  "correctives": {
+    "mode": "none"
+  },
+  "offsets": {
+    "rootY": -0.02018659912729038,
+    "footPitchDegrees": 0,
+    "toePitchDegrees": 0,
+    "geometryYMin": 0.02018659912729038,
+    "geometryYMax": 0.10308659849502728
+  },
+  "metrics": {
+    "triangles": 254,
+    "vertices": 248,
+    "materials": 1,
+    "drawPrimitives": 1,
+    "bytes": 22984,
+    "textures": [
+      "4af0673a4b9fde1c8e5585aee88a9137118c80bc07fee107daeeb11d39b91b13.png",
+      "746390fb54c4b86115ec29e0855ebc7e79b4b6482c299de9431092bbe4495a8f.png",
+      "f50d52f12a2f88eb7a859f7205264c0d8cd67a3650623ae894c73af4243aa4f1.png"
+    ]
+  },
+  "production": {
+    "retargeted": true,
+    "separatedIntegratedBootComponents": 0,
+    "rigidShoulderPlates": 0,
+    "clearanceVerticesAdjusted": 28,
+    "maximumInitialFitChangeM": 0.0019011887186393176,
+    "tailTrianglesCut": 0,
+    "bodyOverlayTriangles": 0
+  },
+  "validation": {
+    "status": "validated-desktop",
+    "artisticApproval": "pending-user-review",
+    "physicalQuest3": "not-tested",
+    "gltfErrors": 0,
+    "gltfWarnings": 3,
+    "integrityReport": "integrity.json",
+    "runtimeReport": "runtime_qa.json",
+    "renderPrefix": "shoes/SHOES_07",
+    "geometrySha256": "718a80105bb4e75b82714c4262a5dbb7066c3fabfb6ae5fa1c2a6985334de03c"
+  },
+  "limitations": [
+    "No cloth simulation; shared humanoid animation only.",
+    "Body masking is reversible and recomputed from original index buffers."
+  ],
+  "measurements": {
+    "soleHeightEstimateM": 0.01373998232319041,
+    "heelElevationEstimateM": 0.026631180556197467,
+    "heelSurfaceYEstimateM": 0.060557762006678256,
+    "forefootSurfaceYEstimateM": 0.03392658145048079,
+    "method": "Lower 20th percentile of upward surface vertices below 0.10m, rear z<-.025m/front z>.070m; visual estimates, not manufacturing measurements.",
+    "floorValidation": "Neutral rest placement only; no foot IK or guaranteed contact throughout actions."
+  },
+  "bodyMaskPolicy": "painted shoe patches only; open foot preserved",
+  "source": {
+    "file": "kitsune_vroid_v3e.vrm",
+    "sha256": "80c9b0ab8b954e4fd2b568325785cf43227524c34a73b90e517f1b712974877b"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "outfits": {
+    "OUTFIT_02": {
+      "geometry": "production/optimized/OUTFIT_02/mesh.glb",
+      "originalGeometry": "production/outfits/OUTFIT_02/mesh.glb"
+    },
+    "OUTFIT_04": {
+      "geometry": "production/optimized/OUTFIT_04/mesh.glb",
+      "originalGeometry": "production/outfits/OUTFIT_04/mesh.glb"
+    },
+    "OUTFIT_06": {
+      "geometry": "production/optimized/OUTFIT_06/mesh.glb",
+      "originalGeometry": "production/outfits/OUTFIT_06/mesh.glb"
+    },
+    "OUTFIT_07": {
+      "geometry": "production/optimized/OUTFIT_07/mesh.glb",
+      "originalGeometry": "production/outfits/OUTFIT_07/mesh.glb"
+    },
+    "OUTFIT_09": {
+      "geometry": "production/optimized/OUTFIT_09/mesh.glb",
+      "originalGeometry": "production/outfits/OUTFIT_09/mesh.glb"
+    },
+    "OUTFIT_12": {
+      "geometry": "production/optimized/OUTFIT_12/mesh.glb",
+      "originalGeometry": "production/outfits/OUTFIT_12/mesh.glb"
+    },
+    "OUTFIT_13": {
+      "geometry": "production/optimized/OUTFIT_13/mesh.glb",
+      "originalGeometry": "production/outfits/OUTFIT_13/mesh.glb"
+    }
+  }
+}

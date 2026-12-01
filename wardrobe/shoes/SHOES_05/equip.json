@@ -1,0 +1,80 @@
+{
+  "id": "SHOES_05",
+  "name": "Tac\u00f3n con pulsera y joya",
+  "origin": "V3C",
+  "geometry": "shoes/SHOES_05/mesh.glb",
+  "configuration": "shoes/SHOES_05/equip.json",
+  "rig": {
+    "contract": "kitsune-raw-v1",
+    "jointNames": [
+      "J_Bip_L_LowerLeg",
+      "J_Bip_L_Foot",
+      "J_Bip_L_ToeBase",
+      "J_Bip_R_LowerLeg",
+      "J_Bip_R_Foot",
+      "J_Bip_R_ToeBase"
+    ],
+    "bindSpace": "canonical glTF metres Y-up; inverseBindMatrices from approved raw rig; mesh bindMatrix identity"
+  },
+  "bodyMask": [],
+  "correctives": {
+    "mode": "none"
+  },
+  "offsets": {
+    "rootY": -0.022141422993111004,
+    "footPitchDegrees": 0,
+    "toePitchDegrees": 0,
+    "geometryYMin": 0.022141422993111004,
+    "geometryYMax": 0.18324443572495547
+  },
+  "metrics": {
+    "triangles": 734,
+    "vertices": 608,
+    "materials": 2,
+    "drawPrimitives": 2,
+    "bytes": 52500,
+    "textures": [
+      "23a23900133c8b6007d42c3562ff3476947145f1dcf2c48c52f4e9ae66f4675a.png",
+      "746390fb54c4b86115ec29e0855ebc7e79b4b6482c299de9431092bbe4495a8f.png",
+      "afee63a805bf5a80d4f8b072fb09590fc630c910e62ef900f26f2a418c33b8bd.png",
+      "f50d52f12a2f88eb7a859f7205264c0d8cd67a3650623ae894c73af4243aa4f1.png"
+    ]
+  },
+  "production": {
+    "retargeted": true,
+    "separatedIntegratedBootComponents": 0,
+    "rigidShoulderPlates": 0,
+    "clearanceVerticesAdjusted": 11,
+    "maximumInitialFitChangeM": 0.012,
+    "tailTrianglesCut": 0,
+    "bodyOverlayTriangles": 0
+  },
+  "validation": {
+    "status": "validated-desktop",
+    "artisticApproval": "pending-user-review",
+    "physicalQuest3": "not-tested",
+    "gltfErrors": 0,
+    "gltfWarnings": 6,
+    "integrityReport": "integrity.json",
+    "runtimeReport": "runtime_qa.json",
+    "renderPrefix": "shoes/SHOES_05",
+    "geometrySha256": "cea3eb1470507a0e74c61650d772825192fd357adab1fe3891e5faeda8910ae0"
+  },
+  "limitations": [
+    "No cloth simulation; shared humanoid animation only.",
+    "Body masking is reversible and recomputed from original index buffers."
+  ],
+  "measurements": {
+    "soleHeightEstimateM": 0.01570032404774411,
+    "heelElevationEstimateM": 0.020414836002995436,
+    "heelSurfaceYEstimateM": 0.05825658304385055,
+    "forefootSurfaceYEstimateM": 0.03784174704085511,
+    "method": "Lower 20th percentile of upward surface vertices below 0.10m, rear z<-.025m/front z>.070m; visual estimates, not manufacturing measurements.",
+    "floorValidation": "Neutral rest placement only; no foot IK or guaranteed contact throughout actions."
+  },
+  "bodyMaskPolicy": "painted shoe patches only; open foot preserved",
+  "source": {
+    "file": "kitsune_vroid_v3c.vrm",
+    "sha256": "7ff598649440256dd77efb00f885838fa0ca455e1468e7f004da9f3fb467ded1"
+  }
+}
